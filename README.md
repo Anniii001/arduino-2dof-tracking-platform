@@ -63,7 +63,7 @@ Designed as a modular, remotely operated pan-tilt mount for heavy payloads (up t
 
 ### 2. Run OpenCV Target Detection
 ```bash
-git clone [https://github.com/](https://github.com/)<your-username>/arduino-2dof-tracking-platform.git
+git clone [https://github.com/](https://github.com/)anniii001/arduino-2dof-tracking-platform.git
 cd arduino-2dof-tracking-platform
 
 pip install opencv-python
